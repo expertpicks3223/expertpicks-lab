@@ -1,19 +1,19 @@
 {
  "resource": "NHL Puck Line Profile",
- "updated_utc": "2026-11-29T17:21Z",
- "data_through": "2026-11-28",
+ "updated_utc": "2026-11-30T21:51Z",
+ "data_through": "2026-11-29",
  "current_season": "2026-27",
  "previous_season": "2025-26",
  "league": {
   "current": {
-   "gp": 854,
-   "wins": 427,
+   "gp": 858,
+   "wins": 429,
    "won_by_2": 251,
-   "win_by_2_pct": 0.5878,
+   "win_by_2_pct": 0.5851,
    "needed_eng_pct": 0.243,
-   "otso_win_pct": 0.2108,
-   "cover_minus_15_pct": 0.2939,
-   "cover_plus_15_pct": 0.7061
+   "otso_win_pct": 0.2121,
+   "cover_minus_15_pct": 0.2925,
+   "cover_plus_15_pct": 0.7075
   },
   "previous": {
    "gp": 2624,
@@ -137,14 +137,14 @@
    "team": "BOS",
    "name": "Boston Bruins",
    "current": {
-    "gp": 25,
-    "wins": 15,
+    "gp": 26,
+    "wins": 16,
     "won_by_2": 12,
-    "win_by_2_pct": 0.8,
+    "win_by_2_pct": 0.75,
     "needed_eng_pct": 0.25,
-    "otso_win_pct": 0.2,
-    "cover_minus_15_pct": 0.48,
-    "cover_plus_15_pct": 0.68
+    "otso_win_pct": 0.25,
+    "cover_minus_15_pct": 0.4615,
+    "cover_plus_15_pct": 0.6923
    },
    "previous": {
     "gp": 82,
@@ -157,7 +157,7 @@
     "cover_plus_15_pct": 0.7683
    },
    "tier": "Wide",
-   "tier_score": 0.6603,
+   "tier_score": 0.642,
    "previous_prices": {
     "minus": {
      "bets": 72,
@@ -352,14 +352,14 @@
    "team": "CHI",
    "name": "Chicago Blackhawks",
    "current": {
-    "gp": 26,
-    "wins": 10,
+    "gp": 27,
+    "wins": 11,
     "won_by_2": 5,
-    "win_by_2_pct": 0.5,
+    "win_by_2_pct": 0.4545,
     "needed_eng_pct": 0.6,
-    "otso_win_pct": 0.3,
-    "cover_minus_15_pct": 0.1923,
-    "cover_plus_15_pct": 0.5385
+    "otso_win_pct": 0.2727,
+    "cover_minus_15_pct": 0.1852,
+    "cover_plus_15_pct": 0.5556
    },
    "previous": {
     "gp": 82,
@@ -372,7 +372,7 @@
     "cover_plus_15_pct": 0.622
    },
    "tier": "Average",
-   "tier_score": 0.5345,
+   "tier_score": 0.5172,
    "previous_prices": {
     "minus": {
      "bets": 74,
@@ -653,14 +653,14 @@
    "team": "MIN",
    "name": "Minnesota Wild",
    "current": {
-    "gp": 28,
+    "gp": 29,
     "wins": 18,
     "won_by_2": 15,
     "win_by_2_pct": 0.8333,
     "needed_eng_pct": 0.2,
     "otso_win_pct": 0.0556,
-    "cover_minus_15_pct": 0.5357,
-    "cover_plus_15_pct": 0.9643
+    "cover_minus_15_pct": 0.5172,
+    "cover_plus_15_pct": 0.9655
    },
    "previous": {
     "gp": 82,
@@ -1298,14 +1298,14 @@
    "team": "VAN",
    "name": "Vancouver Canucks",
    "current": {
-    "gp": 28,
+    "gp": 29,
     "wins": 6,
     "won_by_2": 2,
     "win_by_2_pct": 0.3333,
     "needed_eng_pct": 0.0,
     "otso_win_pct": 0.5,
-    "cover_minus_15_pct": 0.0714,
-    "cover_plus_15_pct": 0.3929
+    "cover_minus_15_pct": 0.069,
+    "cover_plus_15_pct": 0.4138
    },
    "previous": {
     "gp": 82,
