@@ -1,19 +1,19 @@
 {
  "resource": "NHL Puck Line Profile",
- "updated_utc": "2026-12-30T16:43Z",
- "data_through": "2026-12-29",
+ "updated_utc": "2026-12-31T16:55Z",
+ "data_through": "2026-12-30",
  "current_season": "2026-27",
  "previous_season": "2025-26",
  "league": {
   "current": {
-   "gp": 1272,
-   "wins": 636,
-   "won_by_2": 368,
-   "win_by_2_pct": 0.5786,
-   "needed_eng_pct": 0.2582,
-   "otso_win_pct": 0.2264,
-   "cover_minus_15_pct": 0.2893,
-   "cover_plus_15_pct": 0.7107
+   "gp": 1282,
+   "wins": 641,
+   "won_by_2": 371,
+   "win_by_2_pct": 0.5788,
+   "needed_eng_pct": 0.2588,
+   "otso_win_pct": 0.2262,
+   "cover_minus_15_pct": 0.2894,
+   "cover_plus_15_pct": 0.7106
   },
   "previous": {
    "gp": 2624,
@@ -137,14 +137,14 @@
    "team": "BOS",
    "name": "Boston Bruins",
    "current": {
-    "gp": 39,
+    "gp": 40,
     "wins": 21,
     "won_by_2": 16,
     "win_by_2_pct": 0.7619,
     "needed_eng_pct": 0.1875,
     "otso_win_pct": 0.2381,
-    "cover_minus_15_pct": 0.4103,
-    "cover_plus_15_pct": 0.5897
+    "cover_minus_15_pct": 0.4,
+    "cover_plus_15_pct": 0.575
    },
    "previous": {
     "gp": 82,
@@ -180,14 +180,14 @@
    "team": "BUF",
    "name": "Buffalo Sabres",
    "current": {
-    "gp": 39,
+    "gp": 40,
     "wins": 20,
     "won_by_2": 10,
     "win_by_2_pct": 0.5,
     "needed_eng_pct": 0.3,
     "otso_win_pct": 0.3,
-    "cover_minus_15_pct": 0.2564,
-    "cover_plus_15_pct": 0.7179
+    "cover_minus_15_pct": 0.25,
+    "cover_plus_15_pct": 0.725
    },
    "previous": {
     "gp": 82,
@@ -524,14 +524,14 @@
    "team": "EDM",
    "name": "Edmonton Oilers",
    "current": {
-    "gp": 41,
-    "wins": 28,
-    "won_by_2": 18,
-    "win_by_2_pct": 0.6429,
-    "needed_eng_pct": 0.2778,
-    "otso_win_pct": 0.2857,
-    "cover_minus_15_pct": 0.439,
-    "cover_plus_15_pct": 0.8049
+    "gp": 42,
+    "wins": 29,
+    "won_by_2": 19,
+    "win_by_2_pct": 0.6552,
+    "needed_eng_pct": 0.2632,
+    "otso_win_pct": 0.2759,
+    "cover_minus_15_pct": 0.4524,
+    "cover_plus_15_pct": 0.8095
    },
    "previous": {
     "gp": 82,
@@ -544,7 +544,7 @@
     "cover_plus_15_pct": 0.7683
    },
    "tier": "Wide",
-   "tier_score": 0.6595,
+   "tier_score": 0.6665,
    "previous_prices": {
     "minus": {
      "bets": 71,
@@ -567,14 +567,14 @@
    "team": "FLA",
    "name": "Florida Panthers",
    "current": {
-    "gp": 39,
-    "wins": 23,
+    "gp": 40,
+    "wins": 24,
     "won_by_2": 13,
-    "win_by_2_pct": 0.5652,
+    "win_by_2_pct": 0.5417,
     "needed_eng_pct": 0.2308,
-    "otso_win_pct": 0.1739,
-    "cover_minus_15_pct": 0.3333,
-    "cover_plus_15_pct": 0.7692
+    "otso_win_pct": 0.2083,
+    "cover_minus_15_pct": 0.325,
+    "cover_plus_15_pct": 0.775
    },
    "previous": {
     "gp": 82,
@@ -587,7 +587,7 @@
     "cover_plus_15_pct": 0.6098
    },
    "tier": "Average",
-   "tier_score": 0.5233,
+   "tier_score": 0.5114,
    "previous_prices": {
     "minus": {
      "bets": 67,
@@ -610,14 +610,14 @@
    "team": "LAK",
    "name": "Los Angeles Kings",
    "current": {
-    "gp": 37,
-    "wins": 17,
+    "gp": 38,
+    "wins": 18,
     "won_by_2": 9,
-    "win_by_2_pct": 0.5294,
+    "win_by_2_pct": 0.5,
     "needed_eng_pct": 0.1111,
-    "otso_win_pct": 0.2941,
-    "cover_minus_15_pct": 0.2432,
-    "cover_plus_15_pct": 0.6757
+    "otso_win_pct": 0.2778,
+    "cover_minus_15_pct": 0.2368,
+    "cover_plus_15_pct": 0.6842
    },
    "previous": {
     "gp": 82,
@@ -630,7 +630,7 @@
     "cover_plus_15_pct": 0.7439
    },
    "tier": "Tight",
-   "tier_score": 0.4595,
+   "tier_score": 0.4474,
    "previous_prices": {
     "minus": {
      "bets": 73,
@@ -825,14 +825,14 @@
    "team": "NYI",
    "name": "New York Islanders",
    "current": {
-    "gp": 39,
+    "gp": 40,
     "wins": 19,
     "won_by_2": 7,
     "win_by_2_pct": 0.3684,
     "needed_eng_pct": 0.0,
     "otso_win_pct": 0.3158,
-    "cover_minus_15_pct": 0.1795,
-    "cover_plus_15_pct": 0.7436
+    "cover_minus_15_pct": 0.175,
+    "cover_plus_15_pct": 0.725
    },
    "previous": {
     "gp": 82,
@@ -1040,14 +1040,14 @@
    "team": "SEA",
    "name": "Seattle Kraken",
    "current": {
-    "gp": 37,
+    "gp": 38,
     "wins": 16,
     "won_by_2": 10,
     "win_by_2_pct": 0.625,
     "needed_eng_pct": 0.4,
     "otso_win_pct": 0.1875,
-    "cover_minus_15_pct": 0.2703,
-    "cover_plus_15_pct": 0.6757
+    "cover_minus_15_pct": 0.2632,
+    "cover_plus_15_pct": 0.6579
    },
    "previous": {
     "gp": 82,
@@ -1212,14 +1212,14 @@
    "team": "TOR",
    "name": "Toronto Maple Leafs",
    "current": {
-    "gp": 41,
+    "gp": 42,
     "wins": 13,
     "won_by_2": 8,
     "win_by_2_pct": 0.6154,
     "needed_eng_pct": 0.375,
     "otso_win_pct": 0.1538,
-    "cover_minus_15_pct": 0.1951,
-    "cover_plus_15_pct": 0.7317
+    "cover_minus_15_pct": 0.1905,
+    "cover_plus_15_pct": 0.7381
    },
    "previous": {
     "gp": 82,
@@ -1298,14 +1298,14 @@
    "team": "VAN",
    "name": "Vancouver Canucks",
    "current": {
-    "gp": 41,
-    "wins": 8,
-    "won_by_2": 3,
-    "win_by_2_pct": 0.375,
+    "gp": 42,
+    "wins": 9,
+    "won_by_2": 4,
+    "win_by_2_pct": 0.4444,
     "needed_eng_pct": 0.0,
-    "otso_win_pct": 0.375,
-    "cover_minus_15_pct": 0.0732,
-    "cover_plus_15_pct": 0.4146
+    "otso_win_pct": 0.3333,
+    "cover_minus_15_pct": 0.0952,
+    "cover_plus_15_pct": 0.4286
    },
    "previous": {
     "gp": 82,
@@ -1318,7 +1318,7 @@
     "cover_plus_15_pct": 0.5122
    },
    "tier": "Tight",
-   "tier_score": 0.3929,
+   "tier_score": 0.4138,
    "previous_prices": {
     "minus": {
      "bets": 78,
@@ -1427,14 +1427,14 @@
    "team": "WSH",
    "name": "Washington Capitals",
    "current": {
-    "gp": 36,
-    "wins": 21,
-    "won_by_2": 16,
-    "win_by_2_pct": 0.7619,
-    "needed_eng_pct": 0.3125,
-    "otso_win_pct": 0.0952,
-    "cover_minus_15_pct": 0.4444,
-    "cover_plus_15_pct": 0.6389
+    "gp": 37,
+    "wins": 22,
+    "won_by_2": 17,
+    "win_by_2_pct": 0.7727,
+    "needed_eng_pct": 0.3529,
+    "otso_win_pct": 0.0909,
+    "cover_minus_15_pct": 0.4595,
+    "cover_plus_15_pct": 0.6486
    },
    "previous": {
     "gp": 82,
@@ -1447,7 +1447,7 @@
     "cover_plus_15_pct": 0.7317
    },
    "tier": "Wide",
-   "tier_score": 0.7306,
+   "tier_score": 0.737,
    "previous_prices": {
     "minus": {
      "bets": 75,
